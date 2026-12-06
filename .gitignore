@@ -1,0 +1,35 @@
+# --- Patient data: never commit ---
+*.dcm
+*.DCM
+DICOMDIR
+*.zip
+*.ima
+*.nii
+*.nii.gz
+dicom/
+extracted/
+data/
+
+# Intermediate pixel arrays & working renders (derived from patient scans)
+*.npy
+*.npz
+work/
+figs/
+
+# Private (non-anonymized) reports and metadata
+*_private.*
+private/
+meta.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.env
